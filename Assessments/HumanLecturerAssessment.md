@@ -45,3 +45,19 @@
 | OS7. Consistency across requirements - consistent language and vocabulary, no semantically contradictive/conflicting requirements | Yes | 0.33 | |
 | OS8. Completeness - Make sure not to ignore requirements from the input documents | Yes | 0.33 | |
 | OS9. Blacklist - if an identified requirement is discarded because it is confiting, or nonsensical, it should also be recorded in separate section with explanation why it was discarded | Yes | 0.33 | |
+
+# Week 05 Designing
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 1.5b
+- Commentary: the discussion has an interesting pattern of involving you by asking tricky clarifying questions - you assumed the role of someone who knows exactly what they want, well played; be careful not to be maneuvered into position of 'idiot boss' by this approach -> the boss asks you to create new MongoDB database, you suspect he just googled the name and does not really understand why it should be MongoDB, so you try to uncover him by asking "what colour should the database schema be?", and if he answers a concrete colour like "blue", you know he's just full of bullsh*t and you should ignore his decisions on the matter; I am not implying that you are the idiot boss, I am just warning that LLM might maneuver you to making decisions you actually do not need to make sometimes
+
+## Task 2
+- Awarded: 1.5b
+- Commentary: I would add pross and cons of options right after the table with options, positioning them at the bottom of document feels out of place; great that ADR justifies the decision; cool that the ADR also suggests architecture inside the monolith
+
+## Task 3
+- Awarded: 2b
+- Commentary: explicit requirement for iterating in the skill is great; some quality checks might also be explicitly there, as the rest of the skill is nicely detailed and structured; separate file with pitfalls is interesting - my only concern is whether they are applicable across different styles and patterns, or if the LLM will be able to think of specific pitfalls to the system in development; pity that you did not observe much improvement with the skill (at least that is the tone I picked from your report); in general, it should enable you to reproduce your results with much less effort; of course if the point is discussion, you will spend the time discussing with LLM anyway, but maybe you'll need not to explain as many things to it; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
