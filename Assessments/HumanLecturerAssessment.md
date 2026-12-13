@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: explicit requirement for iterating in the skill is great; some quality checks might also be explicitly there, as the rest of the skill is nicely detailed and structured; separate file with pitfalls is interesting - my only concern is whether they are applicable across different styles and patterns, or if the LLM will be able to think of specific pitfalls to the system in development; pity that you did not observe much improvement with the skill (at least that is the tone I picked from your report); in general, it should enable you to reproduce your results with much less effort; of course if the point is discussion, you will spend the time discussing with LLM anyway, but maybe you'll need not to explain as many things to it; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; nice touch about deleting .git to avoid git history cluttering
+
+## Task 2
+- Awarded: 0.75b
+- Commentary: great that you employ code-unit-aware file processing - AST; however, you completely discard non-code files, how to chunk those?; also, what about huge methods - would they be further chunked or is it okay to keep big chunks
+
+## Task 3
+- Awarded: 1.25b
+- Commentary: TF-IDF is an okay choice for embedding, but it would be better to employ an embedding model (even if a small one, just for the sake of it); npy is certainly better choice than plain JSON, however, a vector database would have been even better
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; it is okay to retrieve chunks that are seemingly irrelevant - that may be useful for enforcing repository level consistency (perhaps intentionally including a few low-score matches might explicitly enforce this?)
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that the pipeline worked for most cases; great that you investigate failure causes
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: deterministic dependancy (relevant) code + vector-based similarity code + deterministic tests retrieval combo is great for this kind of tasks; careful - e.g. 'main' method might expand into the whole repository - this would require some constraint enforcements; the feedback loop is also nice; great touch about switching vector retrieval based on repository size 
