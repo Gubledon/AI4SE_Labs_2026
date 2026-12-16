@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: deterministic dependancy (relevant) code + vector-based similarity code + deterministic tests retrieval combo is great for this kind of tasks; careful - e.g. 'main' method might expand into the whole repository - this would require some constraint enforcements; the feedback loop is also nice; great touch about switching vector retrieval based on repository size 
+
+# Week 08 Dissecting
+- Awarded: 5b out of 5b
+- Commentary: your approach works, it appends to system prompt, note that for claude code, system prompt can also be modified (claude --append-system-prompt) or fully replaced (claude --system-prompt) via CLI; task 2 - the slash command is okay - did you also try running it?; task4 - I also found https://github.com/anthropics/claude-code/issues/27359 but perhaps overkill for this lab
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 0b
